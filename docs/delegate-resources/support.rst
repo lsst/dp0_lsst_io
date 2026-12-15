@@ -35,7 +35,7 @@ Hearing about issues and receiving feedback from users is important to Rubin Obs
 Scientific support via the Community Forum
 ==========================================
 
-The `Data Preview 0 Community Forum category <https://community.lsst.org/c/support/dp0>`_ is the best place to ask
+The `Data Products Community Forum category <https://www.rubin.community/c/support/data/34>`_ is the best place to ask
 questions about or report issues with the DP0 data sets, the LSST Science Pipelines, and the Rubin Science Platform's tools and services.
 This subcategory is monitored by the Rubin Observatory `Community Science team (CST) <https://community.lsst.org/g/CST>`_.
 

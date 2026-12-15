@@ -134,7 +134,7 @@ Help with RSP improvements by submitting bug reports via `GitHub issues <https:/
 Help with RSP development by suggesting new RSP features via `GitHub issues <https://github.com/rubin-dp0/Support>`__.
 
 **Share your experiences.**
-Post about your DP0 investigations in the `Data Preview 0 Community Forum category <https://community.lsst.org/c/support/dp0>`__,
+Post about your DP0 investigations in the `Data Products Community Forum category <https://www.rubin.community/c/support/data/34>`__,
 so Rubin Observatory staff can see how users are doing science with the RSP.
 
 
@@ -145,7 +145,7 @@ Extend the benefits of DP0 in the science community
 There are eight `LSST Science Collaborations <https://www.lsstcorporation.org/science-collaborations>`__, and new members are always welcome.
 
 **Participate in the Rubin Community Forum.**
-Ask questions about DP0, or show-and-tell your DP0-related investigations in the `Data Preview 0 Community Forum category <https://community.lsst.org/c/support/dp0>`__.
+Ask questions about DP0, or show-and-tell your DP0-related investigations in the `Data Products Community Forum category <https://www.rubin.community/c/support/data/34>`__.
 Respond to questions or discussion topics raised by other DP0 users.
 This helps to build a global self-supporting network of scientists engaged in LSST research.
 
