@@ -43,7 +43,7 @@ jobs:
       - name: Run tox
         uses: lsst-sqre/run-tox@v1
         with:
-          python-version: "3.11"
+          python-version: "3.13"
           tox-envs: "html"
 
       - name: Upload to Docverse
