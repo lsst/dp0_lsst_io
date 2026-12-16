@@ -40,7 +40,7 @@ RSP accounts are not transferable and users must not share their password with o
 **Who has Rubin data rights?**
 All scientists and students affiliated with an institution in the US and Chile have data rights,
 as well as the international scientists and students whose names appear on the
-`list of international data rights holders <https://www.lsst.org/scientists/international-drh-list>`_.
+`list of international data rights holders <https://in-kind-program.lsst.io/data-rights/international-data-rights-holders.html>`_.
 
 For more information about data rights, please refer to the
 `Rubin Observatory Data Policy <https://docushare.lsst.org/docushare/dsweb/Get/RDO-013>`_.

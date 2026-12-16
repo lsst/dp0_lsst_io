@@ -40,7 +40,7 @@ New user checklist
 ==================
 
 .. Important::
-    Rubin data rights are required in order to become a DP0 user and have an RSP account. Briefly, this includes students and scientists at US and Chilean institutions, and individuals whose name appears on the `list of international data rights holders <https://www.lsst.org/scientists/international-drh-list>`_; find details in the `Rubin Data Policy <https://docushare.lsst.org/docushare/dsweb/Get/RDO-013>`_. If you’re not sure if you have Rubin data rights, please contact Heather Shaughnessy (sheather@slac.stanford.edu) before proceeding with these steps.
+    Rubin data rights are required in order to become a DP0 user and have an RSP account. Briefly, this includes students and scientists at US and Chilean institutions, and individuals whose name appears on the `list of international data rights holders <https://in-kind-program.lsst.io/data-rights/international-data-rights-holders.html>`_; find details in the `Rubin Data Policy <https://docushare.lsst.org/docushare/dsweb/Get/RDO-013>`_. If you’re not sure if you have Rubin data rights, please contact Heather Shaughnessy (sheather@slac.stanford.edu) before proceeding with these steps.
 
 
 **Step 1.**
@@ -71,7 +71,7 @@ Documentation and tutorials
 
 All DP0 users are encouraged to use the documentation and tutorials to learn how to use the RSP to access and analyze LSST data,
 and to generate and test custom software to prepare for when *real commissioning data* are released as Data Preview 1 (DP1) and DP2
-(see the `plans for early science with Rubin Observatory <https://www.lsst.org/scientists/early-science>`__).
+(see the `plans for early science with Rubin Observatory <https://rubinobservatory.org/for-scientists/resources/early-science>`__).
 
 **Review documentation:** the data product definitions are available for the
 `DP0.2 <https://dp0-2.lsst.io/data-products-dp0-2/index.html#dp0-2-data-products-definition-document-dpdd>`__ and
@@ -122,7 +122,7 @@ Read the results from the `DP0.1 survey <https://community.lsst.org/t/the-dp0-1-
 or the `DP0.2 survey <https://community.lsst.org/t/dp0-2-feedback-survey-action-items/7402>`__.
 
 **Reach out to the Rubin Users Committee.**
-The `Rubin Users Committee <https://www.lsst.org/scientists/users-committee>`__ is charged to take feedback from the
+The `Rubin Users Committee <https://rubinobservatory.org/for-scientists/committees-teams/users-committee>`__ is charged to take feedback from the
 community and advocate on behalf of all RSP users.
 The Users Committee can be contacted via email (RubinObs-Users-Committee@lists.lsst.org).
 
@@ -134,7 +134,7 @@ Help with RSP improvements by submitting bug reports via `GitHub issues <https:/
 Help with RSP development by suggesting new RSP features via `GitHub issues <https://github.com/rubin-dp0/Support>`__.
 
 **Share your experiences.**
-Post about your DP0 investigations in the `Data Preview 0 Community Forum category <https://community.lsst.org/c/support/dp0>`__,
+Post about your DP0 investigations in the `Data Products Community Forum category <https://www.rubin.community/c/support/data/34>`__,
 so Rubin Observatory staff can see how users are doing science with the RSP.
 
 
@@ -145,7 +145,7 @@ Extend the benefits of DP0 in the science community
 There are eight `LSST Science Collaborations <https://www.lsstcorporation.org/science-collaborations>`__, and new members are always welcome.
 
 **Participate in the Rubin Community Forum.**
-Ask questions about DP0, or show-and-tell your DP0-related investigations in the `Data Preview 0 Community Forum category <https://community.lsst.org/c/support/dp0>`__.
+Ask questions about DP0, or show-and-tell your DP0-related investigations in the `Data Products Community Forum category <https://www.rubin.community/c/support/data/34>`__.
 Respond to questions or discussion topics raised by other DP0 users.
 This helps to build a global self-supporting network of scientists engaged in LSST research.
 
